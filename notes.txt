@@ -1,0 +1,37 @@
+to create an app run python manage.py startapp app_name
+then go to setting and add it in list of installed apps
+
+to run you need to do: python manage.py runserver
+
+to migrate db: python manage.py makemigrations
+
+
+to define a class:
+
+class Dog:
+    def __init__(self, name):
+        self.name = name
+
+    def speak(self):  # self needs to always be the first parameter
+        print(f"{self.name} says woof!")
+
+d = Dog("Fido")
+d.speak()
+
+
+inhertience:
+class Animal:           # Parent class
+    def speak(self):
+        print("Animal speaks")
+
+class Dog(Animal):      # Child class inherits from Animal
+    def bark(self):
+        print("Woof!")
+
+
+If you want to call the parent’s method inside the child:
+
+class Dog(Animal):
+    def speak(self):
+        super().speak()  # call parent method
+        print("Dog barks too")
